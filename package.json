@@ -1,0 +1,19 @@
+{
+  "name": "ge-test-project",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@galacean/effects": "^1.6.10",
+    "@galacean/effects-plugin-spine": "^1.6.10"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4"
+  }
+}
